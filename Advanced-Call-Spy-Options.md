@@ -38,13 +38,32 @@ Restrict the spied-on targets to only these users.
 Restrict the spied-on target groups to only these groups.
 
 ### Event Logging
+Enable Channel Event Logging (CEL) for this spy code.
+
 ### Generate Hint
+Generate a hint for this spy code.
+
 ### Answered (Bridged) Calls
+Only spy on answered calls. 
+
 ### Say Name
+Play the name of the user being spied-on. Requires the user to have recorded their voicemail name greeting.
+
 ### Quiet Mode
+Don't play the beep or speak the channel name when spying on new channels.
+
 ### Skip Playback
+Do not play back the name of the channel being spied-on.
+
 ### Stop on End
+Exit spying when there are no more channels/extensions to spy on.
+
 ### Exit on Hangup
+Exit spying if the currently spied-on channel/extension hangs up.
+
 ### Cycle DTMF
+Set the DTMF entry to use to cycle through spied targets. NOTE: This will override the default `*` cycle DTMF option.
+
 ### Exit DTMF
+Set the DTMF entry to use to exit spying.
 
